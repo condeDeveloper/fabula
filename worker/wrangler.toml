@@ -1,0 +1,12 @@
+name = "delicate-mode-e8f5"
+main = "src/index.ts"
+compatibility_date = "2025-04-01"
+
+# Substitua pelo seu Account ID (dash.cloudflare.com → barra lateral direita)
+account_id = "5f83f5f32ede71612ea644a2990c9f23"
+
+# TODO(production): Add rate limiting, authentication, and CORS restrictions
+# before going live. The endpoint is currently open to any caller.
+
+[ai]
+binding = "AI"
